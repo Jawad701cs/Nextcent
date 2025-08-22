@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  font-synthesis: none;
+  font-optical-sizing: auto;
+  font-family: "Inter", sans-serif;
+  text-rendering: optimizeLegibility;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+}
+
+@theme {
+  --color-green-n : #4CAF4F ;
+  --color-navColor : #18191F;
+  --color-gray-n : #717171;
+  --color-grayHead-n : #4D4D4D;
+  --color-black-n :  #263238;
+  --color-black-r : #18191F;
+  --color-gray-r :  #89939E;
+  --color-cardColor :  #ABBED166;
+  --color-background-n : #F5F7FA;
+  --color-white-500 : #FFFFFF;
+  --color-inputColor :  #D9DBE1;
+}
+
+
+ 
